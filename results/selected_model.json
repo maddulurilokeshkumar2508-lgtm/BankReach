@@ -1,0 +1,22 @@
+{
+    "model": "Oversampling",
+    "features": [
+        "age",
+        "balance",
+        "day",
+        "campaign",
+        "pdays",
+        "previous",
+        "job",
+        "marital",
+        "education",
+        "default",
+        "housing",
+        "loan",
+        "contact",
+        "month",
+        "poutcome"
+    ],
+    "decision_threshold": 0.5,
+    "selection_metric": "Validation F1"
+}

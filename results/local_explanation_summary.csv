@@ -1,0 +1,3 @@
+Customer,Model_Score_Percent,Prediction,Reference_Logit,Final_Logit
+Customer A,98.84945252088332,Subscribed,-0.3437313044021183,4.453360113230078
+Customer B,16.403003712795464,Not Subscribed,-0.3437313044021183,-1.6285431185873949

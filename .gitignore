@@ -1,0 +1,10 @@
+datasets/
+models/
+*.zip
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.vscode/

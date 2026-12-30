@@ -1,0 +1,3 @@
+Customer,age,job,marital,education,default,balance,housing,loan,contact,day,month,campaign,pdays,previous,poutcome
+Customer A,42,management,married,tertiary,no,3500,no,no,cellular,15,mar,1,90,2,success
+Customer B,30,services,single,secondary,no,200,yes,yes,telephone,20,jan,5,-1,0,unknown

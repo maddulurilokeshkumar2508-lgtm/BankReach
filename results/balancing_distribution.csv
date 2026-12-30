@@ -1,0 +1,5 @@
+Method,Not_Subscribed,Subscribed
+Original Training Data,23944,3182
+Class Weighting,23944,3182
+Oversampling,23944,23944
+Undersampling,3182,3182
